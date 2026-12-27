@@ -1,0 +1,109 @@
+body {
+  background-color: rgb(230, 238, 247);
+
+  font-family: Arial, sans-serif;
+  margin: auto;
+
+  padding: 20px;
+}
+
+h1 {
+  font-size: 26px;
+  margin-bottom: 8px;
+  background: linear-gradient(90deg, #00e5ff, #ff1089);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+p {
+  color: #475569;
+  line-height: 1.6;
+}
+
+#profile_card {
+  background-color: rgb(255, 255, 255);
+  border: 3px solid #cbd5e1;
+  max-width: 360px;
+  margin: 40px auto;
+  padding: 24px;
+  border-radius: 16px;
+  text-align: center;
+}
+
+#availability_status {
+  background-color: #dcfce7;
+  color: #166534;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+#availability_status.busy_Status {
+  background-color: rgb(246, 216, 216);
+  color: red;
+}
+
+#theme_btn {
+  background-color: #f1f5f9;
+  color: #0f172a;
+  border: 1px solid #cbd5e1;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+#ConvertStatus_btn {
+  width: 100%;
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#job_title {
+  color: #16a34a; /* green when Available Now */
+}
+
+.busy_Status {
+  color: red;
+}
+
+#job_title.busy_Status {
+  color: #dc2626; /* red when Busy Now */
+}
+
+/* dark mode */
+
+body.dark {
+  background-color: black;
+  color: white;
+}
+
+body.dark #profile_card {
+  background-color: #0f172a;
+  border-color: yellow;
+}
+
+body.dark p {
+  color: white;
+}
+
+body.dark #theme_btn {
+  background-color: #334155;
+  color: white;
+  border-color: #475569;
+}
+
+body.dark #job_title {
+  color: #4ade80; /* brighter green on dark background */
+}
+
+body.dark #job_title.busy_Status {
+  color: #f87171; /* brighter red on dark background */
+}
